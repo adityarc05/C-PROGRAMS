@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include<stdio.h>
 
 void main(){
@@ -45,3 +46,6 @@ void main(){
         printf("Element not found  ");
     }
 }
+=======
+
+>>>>>>> 898bcc58f890a9b4e6149d3b35dd4960f87b6d5b

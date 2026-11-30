@@ -1,13 +1,11 @@
 #include<stdio.h>
 #include<string.h>
-
 void main(){
     int i, j, n, n_a, watt[50], time,  days, month;
     char app[50][50];
     float  p_kw [50] , units[50], total_amount = 0, total_units = 0;
     printf("Enter the number of appliance : ");
     scanf("%d", &n);
-
     for (i= 0; i < n ; i++){
         printf("Appliance %d : ", i+1);
         scanf("%s", app[i]);
